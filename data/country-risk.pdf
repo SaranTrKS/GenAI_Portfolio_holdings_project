@@ -1,0 +1,238 @@
+Country Risk Report (Comprehensive)
+===================================
+
+This report aggregates all countries and tickers from holdings.csv, exposure.csv, and supply_chain.csv as of October 14, 2025.
+
+-------------------------------------------------------------------------------
+Country: United States (USA)
+Tickers: AAPL, TSLA, MSFT, GOOGL, AMZN, JPM, V, BA, INTC, CSCO, UBER, ADBE, ROST, PEP, AXP, JDST, SPY, GLD, US10Y
+Sectors: Technology, Consumer Discretionary, Financials, Industrials, Communication Services, Consumer Staples, ETF, Government
+Holdings Count: 19
+Exposure Entities: Foxconn (China), China Mobile (China), US Federal Govt (USA), BlackRock (USA), Best Buy (USA), Apple (USA), Delta Air Lines (USA), Walmart (USA), etc.
+Supply Chain Nodes: Foxconn (China), Corning (USA), Quanta Computer (Taiwan), IBM (USA), First Data (USA), Flextronics (Singapore), etc.
+Political Risk: Medium
+ESG Risk: 80
+Recent Events: US Elections, Fed Policy, Cloud Outage, COVID-19
+-------------------------------------------------------------------------------
+Country: India (IND)
+Tickers: RELIANCE.NS, HDFCBANK.NS, INFY.NS, ADANI.NS, AXISBANK.NS, NTPC.NS, ITC.NS, ICICIBANK.NS, BAJAJ-AUTO.NS
+Sectors: Energy, Financials, IT, Utilities, Industrials, Consumer Staples
+Holdings Count: 9
+Exposure Entities: Tata Motors (India), Infosys (India), Indian Railways (India), Coal India Ltd (India), etc.
+Supply Chain Nodes: Jamnagar Refinery (India), Infosys Ltd (India), Tata Consultancy Services (India), Coal India Ltd (India), etc.
+Political Risk: High
+ESG Risk: 70
+Recent Events: India Elections, Coal Shortage, Regulatory
+-------------------------------------------------------------------------------
+Country: China (CHN)
+Tickers: 9988.HK, ICBC, JD, NTES
+Sectors: Consumer Discretionary, Financials, Communication Services
+Holdings Count: 4
+Exposure Entities: Foxconn (China), China Mobile (China), Ant Group (China), Tencent (China), PetroChina (China)
+Supply Chain Nodes: Hangzhou HQ (China), China Post (China), Huawei (China)
+Political Risk: High
+ESG Risk: 75
+Recent Events: China Crackdown, RMB Volatility, COVID-19
+-------------------------------------------------------------------------------
+Country: Japan (JPN)
+Tickers: NSANY, SONY, SMFG, DAIKIN, TM
+Sectors: Consumer Discretionary, Financials, Industrials
+Holdings Count: 5
+Exposure Entities: Sumitomo Electric (Japan), Toyota (Japan), SoftBank (Japan)
+Supply Chain Nodes: Sharp (Japan), Sumitomo Electric (Japan), Toyota City Plant (Japan)
+Political Risk: Low
+ESG Risk: 78
+Recent Events: Japan Earthquake, Trade War
+-------------------------------------------------------------------------------
+Country: Germany (DEU)
+Tickers: SIEGY, DAI, MTU, DB1
+Sectors: Industrials, Consumer Discretionary, Financials
+Holdings Count: 4
+Exposure Entities: Spirit AeroSystems (USA), Hexcel (USA), Frankfurt HQ (Germany), Stuttgart Plant (Germany)
+Supply Chain Nodes: Berlin Plant (Germany), Bosch (Germany)
+Political Risk: Low
+ESG Risk: 80
+Recent Events: EU Emissions, Germany Elections
+-------------------------------------------------------------------------------
+Country: United Kingdom (GBR)
+Tickers: HSBC, ULVR, JDW, BRBY, UL
+Sectors: Financials, Consumer Staples, Consumer Discretionary
+Holdings Count: 5
+Exposure Entities: Standard Chartered (UK), London HQ (UK), Watford HQ (UK)
+Supply Chain Nodes: HSBC Bank (UK), Tata Consultancy Services (India)
+Political Risk: Medium
+ESG Risk: 82
+Recent Events: Brexit, UK Elections
+-------------------------------------------------------------------------------
+Country: France (FRA)
+Tickers: BNP, ORAN
+Sectors: Financials, Communication Services
+Holdings Count: 2
+Exposure Entities: TotalEnergies (France), Paris HQ (France)
+Supply Chain Nodes: Capgemini (France)
+Political Risk: Medium
+ESG Risk: 78
+Recent Events: France Elections, EU Policy
+-------------------------------------------------------------------------------
+Country: Switzerland (CHE)
+Tickers: ROG, CS
+Sectors: Health Care, Financials
+Holdings Count: 2
+Exposure Entities: Novartis (Switzerland), Zurich HQ (Switzerland)
+Supply Chain Nodes: Lonza (Switzerland), ABB (Switzerland)
+Political Risk: Low
+ESG Risk: 85
+Recent Events: Swiss Franc Volatility, Banking Crisis
+-------------------------------------------------------------------------------
+Country: Brazil (BRA)
+Tickers: ABEV3, VALE3, ITUB
+Sectors: Consumer Staples, Materials, Financials
+Holdings Count: 3
+Exposure Entities: Walmart (Brazil), Carajas Mine (Brazil), Petrobras (Brazil)
+Supply Chain Nodes: Ambev SA (Brazil), Vale SA (Brazil)
+Political Risk: High
+ESG Risk: 80
+Recent Events: Brazil Elections, Commodity Prices
+-------------------------------------------------------------------------------
+Country: South Korea (KOR)
+Tickers: SAMSUNG, KEPCO, POSCO
+Sectors: IT, Utilities, Materials
+Holdings Count: 3
+Exposure Entities: SK Hynix (South Korea), Suwon Campus (South Korea), Pohang Steelworks (South Korea)
+Supply Chain Nodes: SK Hynix (South Korea)
+Political Risk: Medium
+ESG Risk: 80
+Recent Events: Korea Tension, Chip Shortage
+-------------------------------------------------------------------------------
+Country: Canada (CAN)
+Tickers: SHOP, RY, SU, ENB
+Sectors: IT, Financials, Energy
+Holdings Count: 4
+Exposure Entities: Amazon (USA), Fort McMurray (Canada), Calgary HQ (Canada)
+Supply Chain Nodes: Shopify Inc. (Canada), Suncor Energy Inc. (Canada)
+Political Risk: Low
+ESG Risk: 88
+Recent Events: Canada Elections, Oil Price Shock
+-------------------------------------------------------------------------------
+Country: Australia (AUS)
+Tickers: BHP, AXJO
+Sectors: Materials, ETF
+Holdings Count: 2
+Exposure Entities: Olympic Dam (Australia), Sydney Exchange (Australia)
+Supply Chain Nodes: BHP Group Ltd (Australia)
+Political Risk: Low
+ESG Risk: 85
+Recent Events: Australia Elections, Commodity Prices
+-------------------------------------------------------------------------------
+Country: Singapore (SGP)
+Tickers: DBS, SGD1M, GRAB
+Sectors: Financials, Government Bonds, Industrials
+Holdings Count: 3
+Exposure Entities: Singtel (Singapore), Marina Bay HQ (Singapore)
+Supply Chain Nodes: Infosys Ltd (India), Monetary Authority of Singapore (Singapore)
+Political Risk: Low
+ESG Risk: 80
+Recent Events: Singapore Elections, SE Asia Slowdown
+-------------------------------------------------------------------------------
+Country: Netherlands (NLD)
+Tickers: ASML, STLA, PHG, UL
+Sectors: IT, Consumer Discretionary, Health Care
+Holdings Count: 4
+Exposure Entities: ASML (Netherlands), Amsterdam HQ (Netherlands), Rotterdam HQ (Netherlands)
+Supply Chain Nodes: ASML (Netherlands)
+Political Risk: Low
+ESG Risk: 90
+Recent Events: EU Elections, Chip Shortage
+-------------------------------------------------------------------------------
+Country: Spain (ESP)
+Tickers: SAN, FER
+Sectors: Financials, Industrials
+Holdings Count: 2
+Exposure Entities: Telefonica (Spain), Madrid HQ (Spain)
+Supply Chain Nodes: Banco Santander SA (Spain), Ferrovial SA (Spain)
+Political Risk: Medium
+ESG Risk: 80
+Recent Events: Spain Elections, EU Policy
+-------------------------------------------------------------------------------
+Country: Thailand (THA)
+Tickers: PTT, CPALL
+Sectors: Energy, Consumer Staples
+Holdings Count: 2
+Exposure Entities: Charoen Pokphand Foods (Thailand), Bangkok HQ (Thailand)
+Supply Chain Nodes: CP All PCL (Thailand)
+Political Risk: Medium
+ESG Risk: 78
+Recent Events: Thailand Elections, Oil Price Shock
+-------------------------------------------------------------------------------
+Country: South Africa (ZAF)
+Tickers: MTN
+Sectors: Telecom
+Holdings Count: 1
+Exposure Entities: Johannesburg HQ (South Africa)
+Supply Chain Nodes: MTN Group Ltd (South Africa)
+Political Risk: High
+ESG Risk: 75
+Recent Events: Africa Elections, FX Risk
+-------------------------------------------------------------------------------
+Country: Denmark (DNK)
+Tickers: NVO
+Sectors: Health Care
+Holdings Count: 1
+Exposure Entities: Bagsvaerd Facility (Denmark)
+Supply Chain Nodes: Novo Nordisk (Denmark)
+Political Risk: Low
+ESG Risk: 92
+Recent Events: EU Elections, Drug Approval
+-------------------------------------------------------------------------------
+Country: Italy (ITA)
+Tickers: ENEL
+Sectors: Utilities
+Holdings Count: 1
+Exposure Entities: Brindisi Power Plant (Italy)
+Supply Chain Nodes: Enel SpA (Italy)
+Political Risk: Low
+ESG Risk: 85
+Recent Events: Italy Elections, EU Energy Crisis
+-------------------------------------------------------------------------------
+Country: Sweden (SWE)
+Tickers: -
+Sectors: -
+Holdings Count: 0
+Exposure Entities: -
+Supply Chain Nodes: -
+Political Risk: Low
+ESG Risk: 90
+Recent Events: -
+-------------------------------------------------------------------------------
+Country: Saudi Arabia (SAU)
+Tickers: -
+Sectors: Energy
+Holdings Count: 0
+Exposure Entities: Saudi Aramco (Saudi Arabia)
+Supply Chain Nodes: Saudi Aramco (Saudi Arabia)
+Political Risk: High
+ESG Risk: 65
+Recent Events: Oil Price Shock
+-------------------------------------------------------------------------------
+Country: Hong Kong (HKG)
+Tickers: -
+Sectors: Financials
+Holdings Count: 0
+Exposure Entities: Hong Kong HQ (Hong Kong)
+Supply Chain Nodes: HSBC Holdings (Hong Kong)
+Political Risk: High
+ESG Risk: 70
+Recent Events: China Crackdown
+-------------------------------------------------------------------------------
+Country: Others
+Tickers: -
+Sectors: -
+Holdings Count: 0
+Exposure Entities: -
+Supply Chain Nodes: -
+Political Risk: -
+ESG Risk: -
+Recent Events: -
+-------------------------------------------------------------------------------
+
+End of Report.

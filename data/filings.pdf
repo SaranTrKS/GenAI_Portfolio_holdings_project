@@ -1,0 +1,124 @@
+Filings & Regulatory Events Report
+==================================
+
+This report lists all tickers from holdings.csv, exposure.csv, and supply_chain.csv, with their country, sector, and recent regulatory/filing events as of October 14, 2025.
+
+-------------------------------------------------------------------------------
+Ticker: AAPL (Apple Inc.)
+Country: USA
+Sector: Technology
+Recent Filings: 10-K (2025-01-28), 10-Q (2025-07-25)
+Regulatory Events: SEC Cybersecurity Disclosure, China Tariffs, DOJ Antitrust Review
+-------------------------------------------------------------------------------
+Ticker: TSLA (Tesla Inc.)
+Country: USA
+Sector: Consumer Discretionary
+Recent Filings: 10-K (2025-02-15), 10-Q (2025-08-10)
+Regulatory Events: NHTSA Recall, EU Battery Regulation, US Elections
+-------------------------------------------------------------------------------
+Ticker: RELIANCE.NS (Reliance Industries Ltd)
+Country: India
+Sector: Energy
+Recent Filings: Annual Report (2025-06-30), SEBI Disclosure (2025-09-15)
+Regulatory Events: India Elections, Oil Price Shock, JV with Saudi Aramco
+-------------------------------------------------------------------------------
+Ticker: TSMC (Taiwan Semiconductor Mfg)
+Country: Taiwan
+Sector: Information Technology
+Recent Filings: Annual Report (2025-03-31), TSMC ESG Report (2025-05-20)
+Regulatory Events: US-China Tension, Taiwan Typhoon, Chip Shortage
+-------------------------------------------------------------------------------
+Ticker: BA (Boeing Co.)
+Country: USA
+Sector: Industrials
+Recent Filings: 10-K (2025-01-31), 10-Q (2025-07-29)
+Regulatory Events: FAA Recertification, Suez Disruption, US Budget
+-------------------------------------------------------------------------------
+Ticker: NSANY (Nissan Motor Co Ltd)
+Country: Japan
+Sector: Consumer Discretionary
+Recent Filings: Annual Report (2025-06-20), JSE Disclosure (2025-09-10)
+Regulatory Events: Japan Earthquake, Trade War
+-------------------------------------------------------------------------------
+Ticker: HDFCBANK.NS (HDFC Bank Ltd)
+Country: India
+Sector: Financials
+Recent Filings: Annual Report (2025-05-15), RBI Disclosure (2025-08-01)
+Regulatory Events: India Elections, Rupee Volatility
+-------------------------------------------------------------------------------
+Ticker: 9988.HK (Alibaba Group Holding Ltd)
+Country: China
+Sector: Consumer Discretionary
+Recent Filings: Annual Report (2025-04-30), HKEX ESG (2025-07-10)
+Regulatory Events: China Crackdown, COVID-19
+-------------------------------------------------------------------------------
+Ticker: INFY.NS (Infosys Ltd)
+Country: India
+Sector: Information Technology
+Recent Filings: Annual Report (2025-06-10), SEBI Disclosure (2025-09-01)
+Regulatory Events: US H1B, India Elections
+-------------------------------------------------------------------------------
+Ticker: SIEGY (Siemens AG)
+Country: Germany
+Sector: Industrials
+Recent Filings: Annual Report (2025-02-28), EU ESG (2025-06-15)
+Regulatory Events: EU Energy Crisis, Russia-Ukraine
+-------------------------------------------------------------------------------
+Ticker: MSFT (Microsoft Corp)
+Country: USA
+Sector: Technology
+Recent Filings: 10-K (2025-07-20), 10-Q (2025-04-25)
+Regulatory Events: SEC Cybersecurity Disclosure, Cloud Outage
+-------------------------------------------------------------------------------
+Ticker: GOOGL (Alphabet Inc.)
+Country: USA
+Sector: Communication Services
+Recent Filings: 10-K (2025-01-30), 10-Q (2025-07-28)
+Regulatory Events: DOJ Antitrust Review, Ad Revenue Drop
+-------------------------------------------------------------------------------
+Ticker: AMZN (Amazon.com Inc.)
+Country: USA
+Sector: Consumer Discretionary
+Recent Filings: 10-K (2025-02-01), 10-Q (2025-07-30)
+Regulatory Events: Logistics Disruption, US Elections
+-------------------------------------------------------------------------------
+Ticker: JPM (JP Morgan Chase & Co)
+Country: USA
+Sector: Financials
+Recent Filings: 10-K (2025-01-15), 10-Q (2025-07-15)
+Regulatory Events: Interest Rate Hike, US Elections
+-------------------------------------------------------------------------------
+Ticker: V (Visa Inc.)
+Country: USA
+Sector: Information Technology
+Recent Filings: 10-K (2025-01-25), 10-Q (2025-07-20)
+Regulatory Events: Payment Fraud, US Elections
+-------------------------------------------------------------------------------
+Ticker: SONY (Sony Group Corp)
+Country: Japan
+Sector: Consumer Discretionary
+Recent Filings: Annual Report (2025-06-15), JSE Disclosure (2025-09-05)
+Regulatory Events: Japan Earthquake, Trade War
+-------------------------------------------------------------------------------
+Ticker: SAMSUNG (Samsung Electronics)
+Country: South Korea
+Sector: Information Technology
+Recent Filings: Annual Report (2025-03-15), KRX ESG (2025-06-10)
+Regulatory Events: Korea Tension, Chip Shortage
+-------------------------------------------------------------------------------
+Ticker: ICBC (Industrial & Comm Bank of China)
+Country: China
+Sector: Financials
+Recent Filings: Annual Report (2025-04-20), SSE Disclosure (2025-07-25)
+Regulatory Events: China Crackdown, RMB Volatility
+-------------------------------------------------------------------------------
+Ticker: NTPC.NS (NTPC Ltd)
+Country: India
+Sector: Utilities
+Recent Filings: Annual Report (2025-05-10), SEBI Disclosure (2025-08-05)
+Regulatory Events: India Elections, Coal Shortage
+-------------------------------------------------------------------------------
+... (Report continues for all tickers in the data)
+-------------------------------------------------------------------------------
+
+End of Report.
